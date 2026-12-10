@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-10
+
 ### Added
 
 - First version of the Wire integration: a send-only `communication` channel that posts Gladys messages in a Wire conversation through a Wire bot token (per-user `contact_schema`), with a "Send a test message" action and an overridable HTTPS bot API address.
@@ -19,4 +21,5 @@ the notes of the version's GitHub Release.
 
 - The template demo devices, weather driver, scene trigger/action and widget.
 
-[Unreleased]: https://github.com/gboulvin/gladys-wire/commits/main
+[Unreleased]: https://github.com/gboulvin/gladys-wire/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/gboulvin/gladys-wire/releases/tag/v1.1.0
