@@ -12,6 +12,11 @@ the notes of the version's GitHub Release.
 
 ### Added
 
-- First version of the Wire integration, created from the Gladys JavaScript template.
+- First version of the Wire integration: a send-only `communication` channel that posts Gladys messages in a Wire conversation through a Wire bot token (per-user `contact_schema`), with a "Send a test message" action and an overridable HTTPS bot API address.
+- Manifest texts and documentation in English, French, German and Spanish.
+
+### Removed
+
+- The template demo devices, weather driver, scene trigger/action and widget.
 
 [Unreleased]: https://github.com/gboulvin/gladys-wire/commits/main
