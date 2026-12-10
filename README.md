@@ -1,12 +1,8 @@
 # Wire
 
-Messagerie chiffrée Wire
-
-_Intégration Wire pour Gladys Assistant._
+Send Gladys notifications to your [Wire](https://wire.com) encrypted messenger, through a Wire bot (send-only communication channel, cloud).
 
 An external integration for [Gladys Assistant](https://gladysassistant.com), built with the official SDK [`@gladysassistant/integration-sdk`](https://github.com/GladysAssistant/integration-sdk-js) (`^0.16.1`), from the [official JavaScript template](https://github.com/GladysAssistant/integration-template-js).
-
-> Status: in development. Follow the progress in the [issues](https://github.com/gboulvin/gladys-wire/issues).
 
 ## Install
 
